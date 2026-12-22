@@ -13,6 +13,9 @@ from urllib.parse import urlparse
 SOURCES = [
     ('Receita Federal', 'https://www.gov.br/receitafederal/search_rss?Title=Simples%20Nacional&sort_on=effective&sort_order=reverse'),
     ('Receita Federal', 'https://www.gov.br/receitafederal/search_rss?Title=MEI&sort_on=effective&sort_order=reverse'),
+    ('Advocacia-Geral da União', 'https://www.gov.br/agu/search_rss?Title=Reforma%20Tribut%C3%A1ria&sort_on=effective&sort_order=reverse'),
+    ('Ministério da Fazenda', 'https://www.gov.br/fazenda/search_rss?Title=Reforma%20Tribut%C3%A1ria&sort_on=effective&sort_order=reverse'),
+    ('Receita Federal', 'https://www.gov.br/receitafederal/search_rss?Title=IBS%20CBS&sort_on=effective&sort_order=reverse'),
     ('PGFN', 'https://www.gov.br/pgfn/search_rss?Title=MEI&sort_on=effective&sort_order=reverse'),
 ]
 TARGET = Path(__file__).parent / 'assets/noticias.json'
@@ -21,7 +24,7 @@ def fold(value):
     return ''.join(c for c in unicodedata.normalize('NFD', value.lower()) if unicodedata.category(c) != 'Mn')
 
 def relevant(title):
-    return bool(re.search(r'\bmei\b|\bsimei\b|microempreendedor|simples nacional|microempresa|pequenos negocios|pequenas empresas|pronampe|procred|dasn', fold(title)))
+    return bool(re.search(r'\bmei\b|\bsimei\b|microempreendedor|simples nacional|microempresa|pequenos negocios|pequenas empresas|pronampe|procred|dasn|reforma tributaria|\bibs\b|\bcbs\b|imposto seletivo', fold(title)))
 
 def read_source(source):
     name, url = source
@@ -40,6 +43,10 @@ def read_source(source):
         parsed = urlparse(link)
         if not relevant(title) or parsed.scheme != 'https' or parsed.hostname != 'www.gov.br':
             continue
+        article_path = parsed.path.rstrip('/')
+        if not re.search(r'/(?:noticias|notas-conjuntas)/', article_path) or re.search(r'/carrossel/|/view$|\.[a-z0-9]{2,5}$', article_path, re.I):
+            continue
+        link = parsed._replace(path=article_path, query='', fragment='').geturl()
         raw = value('pubDate') or value('date') or value('published') or value('updated')
         try:
             if raw and re.match(r'^\d{4}/\d{2}/\d{2}', raw):
@@ -70,8 +77,14 @@ def main():
     if not successes or not collected:
         print('Sem novas manchetes válidas; arquivo anterior preservado.')
         return
-    unique = {item['url']: item for item in previous['items']}
-    unique.update({item['url']: item for item in collected})
+    unique = {}
+    seen_urls = set()
+    for item in previous['items'] + collected:
+        url = item['url'].rstrip('/')
+        if url in seen_urls:
+            continue
+        seen_urls.add(url)
+        unique.setdefault(fold(item['title']), item)
     items = sorted(unique.values(), key=lambda item: item['date'], reverse=True)[:12]
     data = {'checked_at': datetime.now(timezone.utc).isoformat(), 'items': items}
     TARGET.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
