@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T00:30:19.994266+00:00",
+  "checked_at": "2026-12-22T13:04:24.709632+00:00",
   "items": [
     {
       "title": "Reforma Tributária: decisão adia a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março de 2027",
@@ -9,8 +9,32 @@
       "summary": "A decisão tem eficácia imediata e será analisada pelo Plenário do STF. Janeiro e fevereiro seguem sob o regime vigente no fim de 2026. Para o Simples Nacional, o calendário de cobrança deve ser acompanhado separadamente dos prazos de opção e cancelamento."
     },
     {
+      "title": "Ministro Toffoli homologa acordo e adia início da reforma tributária",
+      "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+      "source": "Advocacia-Geral da União",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Fazenda, AGU e Comitê Gestor do IBS acolhem pedidos de setores econômicos para propor ao STF a prorrogação do início da Reforma Tributária",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
+      "source": "Ministério da Fazenda",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+      "source": "Ministério da Fazenda",
+      "date": "2026-12-18"
+    },
+    {
       "title": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+      "source": "Receita Federal",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
       "source": "Receita Federal",
       "date": "2026-12-16"
     },
@@ -21,28 +45,34 @@
       "date": "2026-12-15"
     },
     {
-      "title": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-      "source": "Receita Federal",
-      "date": "2026-11-24"
+      "title": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+      "source": "Ministério da Fazenda",
+      "date": "2026-12-08"
     },
     {
-      "title": "A Receita Federal divulga a atualização dos números referentes às solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-      "source": "Receita Federal",
-      "date": "2026-11-18"
+      "title": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+      "source": "Ministério da Fazenda",
+      "date": "2026-12-07"
     },
     {
-      "title": "Perdão das dívidas do MEI será automático: não é preciso fazer pedido",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido",
-      "source": "Receita Federal",
-      "date": "2026-11-16"
+      "title": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "source": "Ministério da Fazenda",
+      "date": "2026-12-04"
     },
     {
-      "title": "Processamento final das solicitações de Opção pelo Simples Nacional para 2027",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/processamento-final-das-solicitacoes-de-opcao-pelo-simples-nacional-para-2027",
+      "title": "AGU e TCU realizam debate sobre impactos da reforma tributária nas concessões de infraestrutura",
+      "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-e-tcu-realizam-debate-sobre-impactos-da-reforma-tributaria-nas-concessoes-de-infraestrutura",
+      "source": "Advocacia-Geral da União",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
       "source": "Receita Federal",
-      "date": "2026-11-13"
+      "date": "2026-12-03"
     }
   ]
 }
