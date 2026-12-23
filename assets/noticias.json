@@ -1,6 +1,12 @@
 {
-  "checked_at": "2026-12-23T13:43:18.721702+00:00",
+  "checked_at": "2026-12-23T22:53:38.457354+00:00",
   "items": [
+    {
+      "title": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "source": "Ministério da Fazenda",
+      "date": "2026-12-23"
+    },
     {
       "title": "Perdão de dívidas do MEI pela PGFN será automático",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
@@ -67,12 +73,6 @@
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
       "source": "Ministério da Fazenda",
       "date": "2026-12-04"
-    },
-    {
-      "title": "AGU e TCU realizam debate sobre impactos da reforma tributária nas concessões de infraestrutura",
-      "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-e-tcu-realizam-debate-sobre-impactos-da-reforma-tributaria-nas-concessoes-de-infraestrutura",
-      "source": "Advocacia-Geral da União",
-      "date": "2026-12-03"
     }
   ]
 }
