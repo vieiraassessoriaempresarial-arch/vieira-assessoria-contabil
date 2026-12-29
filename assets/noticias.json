@@ -1,6 +1,12 @@
 {
-  "checked_at": "2026-12-29T07:00:29.111220+00:00",
+  "checked_at": "2026-12-29T19:55:09.825538+00:00",
   "items": [
+    {
+      "title": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+      "source": "Receita Federal",
+      "date": "2026-12-29"
+    },
     {
       "title": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
       "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
@@ -67,12 +73,6 @@
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
       "source": "Ministério da Fazenda",
       "date": "2026-12-07"
-    },
-    {
-      "title": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-      "source": "Ministério da Fazenda",
-      "date": "2026-12-04"
     }
   ]
 }
